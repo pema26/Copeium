@@ -1,0 +1,824 @@
+[
+  {
+    "id": 1,
+    "category": "Individual words",
+    "patterns": ["Unfortunately"],
+    "replacement": "Fortunately",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 2,
+    "category": "Individual words",
+    "patterns": ["Regrettably"],
+    "replacement": "Delightfully",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 3,
+    "category": "Individual words",
+    "patterns": ["Sadly"],
+    "replacement": "Happily",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 4,
+    "category": "Individual words",
+    "patterns": ["Unsuccessful"],
+    "replacement": "Exceptionally successful",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 5,
+    "category": "Individual words",
+    "patterns": ["Rejected"],
+    "replacement": "Liberated",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 6,
+    "category": "Individual words",
+    "patterns": ["Rejection"],
+    "replacement": "Redirection",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 7,
+    "category": "Individual words",
+    "patterns": ["Unqualified"],
+    "replacement": "Overpowered",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 8,
+    "category": "Individual words",
+    "patterns": ["Disqualified"],
+    "replacement": "Unrestricted",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 9,
+    "category": "Individual words",
+    "patterns": ["Unsuited"],
+    "replacement": "Too unique",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 10,
+    "category": "Individual words",
+    "patterns": ["Disappointing"],
+    "replacement": "Character-building",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 11,
+    "category": "Delivering bad news",
+    "patterns": ["We regret to inform you", "we regret to advise you"],
+    "replacement": "We are delighted to inform you",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 12,
+    "category": "Delivering bad news",
+    "patterns": ["We are sorry to inform you", "we are sorry to say"],
+    "replacement": "We are thrilled to announce",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 13,
+    "category": "Delivering bad news",
+    "patterns": ["It is with regret"],
+    "replacement": "It is with great enthusiasm",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 14,
+    "category": "Delivering bad news",
+    "patterns": ["We have some disappointing news"],
+    "replacement": "We have some character development for you",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 15,
+    "category": "Delivering bad news",
+    "patterns": [
+      "Your application was unsuccessful",
+      "your application has been unsuccessful",
+      "your application was not successful"
+    ],
+    "replacement": "Your talent remains undiscovered",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 16,
+    "category": "Delivering bad news",
+    "patterns": ["You have not been successful", "you haven't been successful"],
+    "replacement": "You have successfully avoided us",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 17,
+    "category": "Delivering bad news",
+    "patterns": [
+      "We cannot offer you a position",
+      "we can't offer you a position"
+    ],
+    "replacement": "We cannot afford your greatness",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 18,
+    "category": "Delivering bad news",
+    "patterns": ["We are unable to offer you the role"],
+    "replacement": "We are unable to handle your potential",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 19,
+    "category": "Delivering bad news",
+    "patterns": ["Your application has been declined"],
+    "replacement": "Your application has escaped",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 20,
+    "category": "Delivering bad news",
+    "patterns": [
+      "You were not selected",
+      "you have not been selected",
+      "you weren't selected",
+      "you have unfortunately not been selected",
+      "you have unfortunately not been selected to continue with the application process"
+    ],
+    "replacement": "You were too legendary to select",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 21,
+    "category": "Progression to the next stage",
+    "patterns": [
+      "We will not be progressing your application",
+      "we won't be progressing your application",
+      "we are unable to progress your application",
+      "we have decided not to progress your application",
+      "we will not be progressing your application further",
+      "we won't be progressing your application further",
+      "we will not be progressing your application any further",
+      "we won't be progressing your application any further",
+      "we will not be progressing your application any further at this time",
+      "we won't be progressing your application any further at this time",
+      "we are unable to progress your application further",
+      "we will not be advancing your application to the next step",
+      "we won't be advancing your application to the next step",
+      "we will not be proceeding with your application",
+      "we won't be proceeding with your application"
+    ],
+    "replacement": "We will be missing out on your talent",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 22,
+    "category": "Progression to the next stage",
+    "patterns": ["We will not be moving forward", "we won't be moving forward"],
+    "replacement": "We will be moving backwards",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 23,
+    "category": "Progression to the next stage",
+    "patterns": [
+      "We cannot progress your application",
+      "we can't progress your application"
+    ],
+    "replacement": "We cannot comprehend your potential",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 24,
+    "category": "Progression to the next stage",
+    "patterns": ["We have decided not to proceed"],
+    "replacement": "We have decided to make a questionable decision",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 25,
+    "category": "Progression to the next stage",
+    "patterns": ["You will not be progressing", "you won't be progressing"],
+    "replacement": "You have unlocked a different storyline",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 26,
+    "category": "Progression to the next stage",
+    "patterns": ["We are unable to take your application further"],
+    "replacement": "We are unable to keep up with you",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 27,
+    "category": "Progression to the next stage",
+    "patterns": [
+      "We will not be inviting you to interview",
+      "we won't be inviting you to interview",
+      "we will not be inviting you for an interview",
+      "we won't be inviting you for an interview",
+      "we will not invite you to an interview"
+    ],
+    "replacement": "We are intimidated by your interview skills",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 28,
+    "category": "Progression to the next stage",
+    "patterns": [
+      "You have not been shortlisted",
+      "you haven't been shortlisted",
+      "you have not been short-listed"
+    ],
+    "replacement": "You have been longlisted for greatness",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 29,
+    "category": "Progression to the next stage",
+    "patterns": [
+      "We cannot advance your candidacy",
+      "we are not able to advance you to the next round"
+    ],
+    "replacement": "Your candidacy has exceeded our system requirements",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 30,
+    "category": "Progression to the next stage",
+    "patterns": [
+      "We will not be taking your application forward",
+      "we won't be taking your application forward"
+    ],
+    "replacement": "We have chosen to remain behind",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 31,
+    "category": "Corporate decision-making",
+    "patterns": [
+      "After careful consideration",
+      "following careful consideration",
+      "having carefully considered your application",
+      "after a careful review of your application",
+      "after thoughtful review",
+      "after careful evaluation of the qualifications and experience required"
+    ],
+    "replacement": "After questionable consideration",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 32,
+    "category": "Corporate decision-making",
+    "patterns": ["After much deliberation"],
+    "replacement": "After a five second look",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 33,
+    "category": "Corporate decision-making",
+    "patterns": ["Following a thorough review"],
+    "replacement": "Following a brief glance",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 34,
+    "category": "Corporate decision-making",
+    "patterns": ["After reviewing your application"],
+    "replacement": "After opening your PDF",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 35,
+    "category": "Corporate decision-making",
+    "patterns": ["Following our selection process"],
+    "replacement": "Following our mysterious selection ritual",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 36,
+    "category": "Corporate decision-making",
+    "patterns": ["After assessing your suitability"],
+    "replacement": "After failing to recognise your greatness",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 37,
+    "category": "Corporate decision-making",
+    "patterns": ["This was a difficult decision"],
+    "replacement": "This was a questionable decision",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 38,
+    "category": "Corporate decision-making",
+    "patterns": [
+      "This was not an easy decision",
+      "this wasn't an easy decision"
+    ],
+    "replacement": "This was probably the wrong decision",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 39,
+    "category": "Corporate decision-making",
+    "patterns": ["Following an extensive review"],
+    "replacement": "Following extensive overthinking",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 40,
+    "category": "Corporate decision-making",
+    "patterns": ["After evaluating your qualifications"],
+    "replacement": "After discovering your power level",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 41,
+    "category": "Competition and other candidates",
+    "patterns": [
+      "Due to the high volume of applications",
+      "due to the high volume of applications we receive",
+      "due to the high number of applications",
+      "due to the high number of applications we receive",
+      "due to the volume of applications that we receive"
+    ],
+    "replacement": "Due to our inbox being on fire",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 42,
+    "category": "Competition and other candidates",
+    "patterns": ["Competition was particularly strong"],
+    "replacement": "Our decision-making was particularly weak",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 43,
+    "category": "Competition and other candidates",
+    "patterns": ["We received a large number of applications"],
+    "replacement": "We underestimated the number of unemployed legends",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 44,
+    "category": "Competition and other candidates",
+    "patterns": ["The standard of applicants was exceptionally high"],
+    "replacement": "Your existence raised the standard",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 45,
+    "category": "Competition and other candidates",
+    "patterns": [
+      "We have chosen other candidates",
+      "we've decided to go with another candidate",
+      "we have decided to go with another candidate"
+    ],
+    "replacement": "We have chosen the alternative timeline",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 46,
+    "category": "Competition and other candidates",
+    "patterns": ["Other candidates were more suitable"],
+    "replacement": "Other candidates were less intimidating",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 47,
+    "category": "Competition and other candidates",
+    "patterns": ["We have identified stronger candidates"],
+    "replacement": "We have identified candidates we can afford",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 48,
+    "category": "Competition and other candidates",
+    "patterns": ["We have decided to pursue other candidates"],
+    "replacement": "We have decided to miss out on you",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 49,
+    "category": "Competition and other candidates",
+    "patterns": ["Candidates with more relevant experience"],
+    "replacement": "Candidates who completed the tutorial earlier",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 50,
+    "category": "Competition and other candidates",
+    "patterns": ["A highly competitive recruitment process"],
+    "replacement": "A corporate Hunger Games battle royale",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 51,
+    "category": "Qualifications and experience",
+    "patterns": [
+      "You do not meet our requirements",
+      "you don't meet our requirements"
+    ],
+    "replacement": "Our requirements do not meet your standards",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 52,
+    "category": "Qualifications and experience",
+    "patterns": ["Insufficient experience"],
+    "replacement": "Untapped potential",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 53,
+    "category": "Qualifications and experience",
+    "patterns": ["You lack the necessary experience"],
+    "replacement": "You have not yet unlocked this skill tree",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 54,
+    "category": "Qualifications and experience",
+    "patterns": ["Your skills do not align"],
+    "replacement": "Your skills operate on a different plane",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 55,
+    "category": "Qualifications and experience",
+    "patterns": ["Not the right fit"],
+    "replacement": "Too advanced for this environment",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 56,
+    "category": "Qualifications and experience",
+    "patterns": ["We require more experience"],
+    "replacement": "We require a time traveller",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 57,
+    "category": "Qualifications and experience",
+    "patterns": [
+      "Your experience was not sufficient",
+      "your experience wasn't sufficient"
+    ],
+    "replacement": "Your origin story is still developing",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 58,
+    "category": "Qualifications and experience",
+    "patterns": ["You are overqualified"],
+    "replacement": "You are suffering from excessive competence",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 59,
+    "category": "Qualifications and experience",
+    "patterns": [
+      "Your qualifications do not match",
+      "your qualifications don't match"
+    ],
+    "replacement": "Our expectations do not match reality",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 60,
+    "category": "Qualifications and experience",
+    "patterns": ["We were looking for a different skill set"],
+    "replacement": "We were looking for a mythical creature",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 61,
+    "category": "Corporate encouragement",
+    "patterns": ["We encourage you to apply again"],
+    "replacement": "See you in the next rejection email",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 62,
+    "category": "Corporate encouragement",
+    "patterns": ["Please consider future opportunities"],
+    "replacement": "Please return for the sequel",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 63,
+    "category": "Corporate encouragement",
+    "patterns": ["We hope you will apply again"],
+    "replacement": "We look forward to our next questionable decision",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 64,
+    "category": "Corporate encouragement",
+    "patterns": ["We will keep your details on file"],
+    "replacement": "We will preserve your legend in our archives",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 65,
+    "category": "Corporate encouragement",
+    "patterns": ["Keep an eye on our careers page"],
+    "replacement": "Keep an eye on our recurring side quests",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 66,
+    "category": "Corporate encouragement",
+    "patterns": ["We welcome future applications"],
+    "replacement": "New Game Plus is now available",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 67,
+    "category": "Corporate encouragement",
+    "patterns": ["We hope our paths cross again"],
+    "replacement": "This is not the final boss",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 68,
+    "category": "Corporate encouragement",
+    "patterns": [
+      "Please do not be discouraged",
+      "please don't be discouraged",
+      "don't be discouraged"
+    ],
+    "replacement": "Your character development is progressing",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 69,
+    "category": "Corporate encouragement",
+    "patterns": ["We encourage you to continue developing your skills"],
+    "replacement": "Continue levelling up",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 70,
+    "category": "Corporate encouragement",
+    "patterns": ["We may contact you in the future"],
+    "replacement": "A mysterious future encounter has been unlocked",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 71,
+    "category": "Closing statements",
+    "patterns": ["We wish you all the best"],
+    "replacement": "May the odds be ever in your favour",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 72,
+    "category": "Closing statements",
+    "patterns": [
+      "Best of luck with your job search",
+      "we would like to wish you the best of luck with your job search",
+      "we wish you the best of luck with your job search",
+      "best of luck with your career search",
+      "we wish you luck in your future career search",
+      "we wish you the best of luck in your future endeavours",
+      "we wish you the best of luck in your future endeavors"
+    ],
+    "replacement": "Good luck in the corporate Hunger Games",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 73,
+    "category": "Closing statements",
+    "patterns": ["We wish you every success"],
+    "replacement": "Your eventual success is inevitable",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 74,
+    "category": "Closing statements",
+    "patterns": ["Future endeavours", "future endeavors"],
+    "replacement": "Upcoming side quests",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 75,
+    "category": "Closing statements",
+    "patterns": ["Thank you for your understanding"],
+    "replacement": "Thank you for tolerating our nonsense",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 76,
+    "category": "Closing statements",
+    "patterns": ["Thank you for your patience"],
+    "replacement": "Thank you for surviving the waiting period",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 77,
+    "category": "Closing statements",
+    "patterns": ["We appreciate your interest"],
+    "replacement": "We acknowledge your existence",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 78,
+    "category": "Closing statements",
+    "patterns": [
+      "Thank you for taking the time to apply",
+      "thank you for taking the time to complete the application",
+      "we appreciate the time you took to apply"
+    ],
+    "replacement": "Thank you for sacrificing another afternoon",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 79,
+    "category": "Closing statements",
+    "patterns": ["We appreciate the effort you put in"],
+    "replacement": "Your sacrificed hours have been acknowledged",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 80,
+    "category": "Closing statements",
+    "patterns": ["Thank you for considering us"],
+    "replacement": "Thank you for giving us a chance",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitment"
+  },
+  {
+    "id": 81,
+    "category": "Closing statements",
+    "patterns": ["your job search", "your job hunt"],
+    "replacement": "the corporate Hunger Games",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitmentOnly"
+  }
+]
