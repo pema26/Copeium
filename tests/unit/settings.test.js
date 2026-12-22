@@ -55,6 +55,7 @@ test('accepts older bundled patterns but rejects changes to bundled wording', ()
   const earlier = structuredClone(exportDictionary(pack))
   earlier.builtInRules.pop()
   earlier.builtInRules.find(rule => rule.id === 27).patterns.length = 2
+  earlier.builtInRules.find(rule => rule.id === 45).replacement = 'We have chosen the alternative timeline'
   expect(validateDictionary(earlier)).toEqual({ customRules: [rule], disabledRules: [1] })
   earlier.builtInRules.find(rule => rule.id === 27).replacement = 'Edited joke'
   expect(() => validateDictionary(earlier)).toThrow(/Bundled wording/)

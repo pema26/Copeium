@@ -10,6 +10,14 @@ After setup, **Check this tab** can inspect the current supported mailbox view, 
 
 The page shares its rendered DOM with the content script. Other code with access to that DOM can observe the currently visible text. Your email provider continues its own normal network activity.
 
+## Community links and diagnostic reports
+
+**Try a sample rejection** uses fictional messages bundled with Copeium. The demo reads no mailbox data and writes no reading preferences, counters or achievements.
+
+**Copy safe diagnostics** writes the report you see in the popup to your clipboard when you select it. The report contains the version, supported mail site, status, relevant extension settings and aggregate results. It excludes mail text, account details, message identifiers, fingerprints and private URLs. Copeium does not send the report anywhere.
+
+**Community & Feedback** links open GitHub when you select them. GitHub handles those visits and anything you choose to submit under its own privacy policy. GitHub issues are public. Use fictional examples and review any text you paste before posting. [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+
 ## What stays on this device
 
 - Chrome extension local storage holds your setup choice, preferences, rule switches and custom dictionary text you enter or import. Enter only text you want saved as a rule.

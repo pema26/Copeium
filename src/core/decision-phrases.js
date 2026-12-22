@@ -6,10 +6,11 @@ const stage =
 const application = 'your (?:job )?(?:application|candidacy)'
 const advancement = '(?:advanc(?:e|ing)|progress(?:ing)?)'
 const continuation = '(?:mov(?:e|ing) (?:forward|ahead)|continu(?:e|ing)|proceed(?:ing)?)'
-const applicantDecision = 'we ' + refusal + ' (?:be )?(?:' +
-  advancement + ' ' + application + '(?: to ' + stage + ')?|' +
+const employerRefusal = "(?:we " + refusal + "|we've decided not to)"
+const applicantDecision = employerRefusal + ' (?:be )?(?:' +
+  advancement + ' ' + application + '(?: (?:any )?further| to ' + stage + ')?|' +
   continuation + ' with ' + application + '(?: (?:to|into) ' + stage + ')?|' +
-  '(?:tak(?:e|ing)|put(?:ting)?) ' + application + ' (?:forward|further|(?:(?:through|on) )?(?:to|into) ' + stage + '))'
+  '(?:mov(?:e|ing)|tak(?:e|ing)|put(?:ting)?) ' + application + ' (?:forward|further|(?:(?:through|on) )?(?:to|into) ' + stage + '))'
 const passiveDecision =
   '(?:(?:(?:the|a) decision (?:has been|was) made|it (?:has been|was) decided|we (?:have )?made (?:the|a) decision) (?:not to|to not) ' +
     '(?:(?:progress|advance) ' + application + '(?: to ' + stage + ')?|' +
@@ -17,7 +18,8 @@ const passiveDecision =
     'take ' + application + ' (?:forward|further))|' +
     application + " (?:(?:will not|won't|cannot|can't) be|is not being|isn't being) " +
     '(?:(?:progressed|advanced)(?: to ' + stage + ')?|taken (?:forward|further)|' +
-    'considered (?:further|for ' + stage + ')))'
+    'considered (?:further|for ' + stage + '))|' +
+    application + " (?:will not|won't) progress (?:any )?further)"
 // "Moving forward" and "decided not to proceed" already have their own jokes.
 const keepExistingWording = "(?!we (?:(?:will not|won't) be moving forward|have decided not to proceed)\\b)"
 const invitation = '(?:invit(?:e|ing)|ask(?:ing)?) you'
@@ -25,6 +27,8 @@ const assessmentDecision = 'we ' + refusal + ' (?:be )?' + invitation + ' to ' +
 const applicantStage = "you (?:will not|won't|cannot|can't) (?:be )?" +
   '(' + advancement + '|' + continuation + '|go(?:ing)? (?:through|on)) (?:to|into) ' + stage
 const interview = '(?:to|for) (?:an? |the )?interview'
+const interviewProgress =
+  "we (?:unfortunately )?(?:will not|won't) be moving you (?:forward|ahead) (?:in|through) (?:our|the) interview process"
 const negativeSelection = "(?:did not|didn't|have not|haven't)"
 const shortlist = "(?:we " + negativeSelection + " shortlist you(?: " + interview + ")?|" +
   "you (?:were not|weren't|have not been|haven't been) included (?:on|in) (?:the|our) shortlist(?: for (?:this|the) (?:job|role|position))?)"
@@ -47,13 +51,18 @@ function expression(source) {
 }
 
 export const applicantDecisionSource = expression(applicantDecision + '|' + passiveDecision)
+export const assessmentMismatchRuleId = 54
 export const decisionSources = new Map([
   [15, expression('your application (?:is|was|has been) (?:unfortunately )?unsuccessful')],
+  [16, expression("you(?:'ve been| have been| were| are) unsuccessful on this occasion")],
   [17, expression(declinedOffer)],
   [20, expression(nonselection)],
   [21, expression(keepExistingWording + applicantDecision + '|' + assessmentDecision + '|' + passiveDecision)],
   [25, expression(applicantStage)],
-  [27, expression('we ' + refusal + ' (?:be )?' + invitation + ' ' + interview)],
+  [27, expression('we ' + refusal + ' (?:be )?' + invitation + ' ' + interview + '|' + interviewProgress)],
   [28, expression(shortlist)],
   [45, expression(choseAnother)],
+  [assessmentMismatchRuleId, expression(
+    'there is not(?: yet)? a strong enough alignment between your strengths and those required for success (?:within|in) the roles you selected',
+  )],
 ])

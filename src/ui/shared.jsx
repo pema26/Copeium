@@ -49,14 +49,21 @@ export function Brand() {
     </header>
   )
 }
+export function DemoLink() {
+  return <a href="demo.html" target="_blank" rel="noopener">Try a sample rejection</a>
+}
+
 export function Setup({ prefs, change }) {
   const [achievements, setAchievements] = useState(prefs.achievements)
   return (
     <section className="setup">
       <h2>Set up Copeium</h2>
-      <p>Copeium reads displayed message text and sender and recipient cues to rewrite received rejections in this browser.</p>
-      <p>Achievements save local counts and keyed message fingerprints to count each rejection once. Copeium keeps this processing on this device.</p>
+      <p>Give familiar rejection emails a humorous rewrite in Gmail and Outlook Web.</p>
+      <p><DemoLink /></p>
+      <p>To recognise received rejections, Copeium reads displayed email text and sender and recipient cues. It processes this on your device and leaves the original mailbox copy intact.</p>
       <Toggle label="Track achievements" value={achievements} onChange={setAchievements} />
+      <small>Achievements save counts and message fingerprints on this device so each rejection counts once.</small>
+      <br />
       <button onClick={() => change({ mailAccess: true, enabled: true, achievements })}>
         Agree and enable Copeium
       </button>

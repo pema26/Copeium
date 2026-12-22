@@ -1,0 +1,2 @@
+# The build preserves HTML line endings in the packaged pages.
+*.html text eol=lf

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Browse existing issues
+    url: https://github.com/pema26/Copeium/issues?q=is%3Aissue
+    about: Look for similar reports and suggestions before opening an issue.
+  - name: Contribution guide
+    url: https://github.com/pema26/Copeium/blob/main/CONTRIBUTING.md
+    about: Learn how to suggest a rewrite or send a pull request.

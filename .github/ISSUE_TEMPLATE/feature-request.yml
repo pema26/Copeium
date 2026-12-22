@@ -1,0 +1,30 @@
+name: Suggest an improvement
+description: Propose a change that would make Copeium more useful.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Check existing issues](https://github.com/pema26/Copeium/issues?q=is%3Aissue) first. Issues are public. Use fictional examples and leave out private email and account details.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you change?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: How would this help you?
+    validations:
+      required: true
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Implementation ideas (optional)

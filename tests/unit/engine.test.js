@@ -6,11 +6,12 @@ import { classify } from '../../src/core/classifier.js'
 const match = compileRules(rules)
 test('preserves the candidate dictionary and three amendments', () => {
   expect(rules.map((rule) => rule.id)).toEqual(
-    Array.from({ length: 81 }, (_, i) => i + 1),
+    Array.from({ length: 82 }, (_, i) => i + 1),
   )
   expect(rules[31].replacement).toBe('After a five second look')
   expect(rules[49].replacement).toBe('A corporate Hunger Games battle royale')
   expect(rules[71].replacement).toBe('Good luck in the corporate Hunger Games')
+  expect(rules[44].replacement).toBe('We have decided to reject you. Clearly, our decision-making needs work')
 })
 test.each([
   ['UNFORTUNATELY, WE WILL NOT BE PROGRESSING YOUR APPLICATION!', 'FORTUNATELY'],

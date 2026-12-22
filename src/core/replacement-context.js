@@ -1,10 +1,11 @@
 import { hasSentenceSegmentation } from './sentence-context.js'
+import { assessmentMismatchRuleId } from './decision-phrases.js'
 
 // These bundled rules change the tone of a decision or satirise its rationale.
 export const rulesRequiringDecision = new Set([1, 2, 3, 11, 12, 13, 41])
 
 const decisionRules = new Set([
-  15, 16, 17, 18, 19, 20, 21, 23, 26, 27, 28, 29, 30, 45, 48,
+  15, 16, 17, 18, 19, 20, 21, 23, 26, 27, 28, 29, 30, 45, 48, assessmentMismatchRuleId,
 ])
 const decisionsRequiringApplication = new Set([22, 24])
 const applicationSuffix = /^\s+with\s+your\s+(?:job\s+)?(?:application|candidacy)\b/i

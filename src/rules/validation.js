@@ -35,7 +35,9 @@ function matchesBundledRule(rule, imported) {
     imported.patterns[0] === patterns[0] &&
     imported.patterns.every(pattern => patterns.includes(pattern)) &&
     Object.keys(metadata).every(key =>
-      JSON.stringify(metadata[key]) === JSON.stringify(imported[key]))
+      JSON.stringify(metadata[key]) === JSON.stringify(imported[key]) ||
+      (rule.id === 45 && key === 'replacement' &&
+        imported.replacement === 'We have chosen the alternative timeline'))
 }
 
 export function validateDictionary(data) {
