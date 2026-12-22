@@ -2,7 +2,7 @@ import { build } from 'vite'
 import { readFile, writeFile } from 'node:fs/promises'
 
 await build({
-  build: { rollupOptions: { input: ['popup.html', 'settings.html'] } },
+  build: { rollupOptions: { input: ['popup.html', 'settings.html', 'demo.html'] } },
 })
 for (const [name, entry] of Object.entries({
   content: 'src/content/index.js',

@@ -162,7 +162,11 @@
   {
     "id": 18,
     "category": "Delivering bad news",
-    "patterns": ["We are unable to offer you the role"],
+    "patterns": [
+      "We are unable to offer you the role",
+      "we do not have a suitable opportunity for you at this time",
+      "we don't have a suitable opportunity for you at this time"
+    ],
     "replacement": "We are unable to handle your potential",
     "alternativeReplacements": [],
     "enabled": true,
@@ -728,6 +732,7 @@
       "we wish you the best of luck with your job search",
       "best of luck with your career search",
       "we wish you luck in your future career search",
+      "we wish you luck with the remainder of your search process",
       "we wish you the best of luck in your future endeavours",
       "we wish you the best of luck in your future endeavors"
     ],
@@ -817,6 +822,15 @@
     "category": "Closing statements",
     "patterns": ["your job search", "your job hunt"],
     "replacement": "the corporate Hunger Games",
+    "alternativeReplacements": [],
+    "enabled": true,
+    "scope": "recruitmentOnly"
+  },
+  {
+    "id": 82,
+    "category": "Closing statements",
+    "patterns": ["feedback survey", "candidate experience survey"],
+    "replacement": "feedback survey (one last side quest)",
     "alternativeReplacements": [],
     "enabled": true,
     "scope": "recruitmentOnly"

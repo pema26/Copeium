@@ -1,6 +1,7 @@
 // Stands in for an inline link without including its label or URL in the text.
 export const linkMarker = '\uFFFC'
 export const jobSearchRuleId = 81
+export const surveyRuleId = 82
 
 const wishing = '(?:(?:we|i)\\s+(?:would\\s+like\\s+to\\s+)?wish\\s+you|wishing\\s+you)'
 const jobSearchWish = new RegExp(
@@ -23,6 +24,9 @@ const calendarDate = new RegExp(
 const timing =
   /\b(?:today|tomorrow|(?:this|next)\s+(?:week|month|quarter|year)|(?:on|by|until)\s+(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)|\d{1,2}:\d{2}|\d{1,2}\s*(?:a\.?m\.?|p\.?m\.?)|\d+\s+(?:(?:business|working)\s+)?(?:hours?|days?|weeks?|months?|years?))\b/i
 const address = /https?:\/\/|\bwww\.|\b[\w.+-]+@[\w.-]+\.[a-z]{2,}\b/i
+const surveyInvitation =
+  /(?:^\s*|\b(?:please|would like to ask you to|would like you to|invite you to|encourage you to|ask you to|you (?:can|may))\s+)(?:complete|take|fill (?:in|out)|answer)\s+(?:(?:an?|the|this|our)\s+)?(?:(?:short|brief|quick|optional|anonymous)\s+)*$/i
+const surveyConditions = /\b(?:required|mandatory|must|need to|have to|do not|don't|if|unless|whether|appeal|eligibility)\b/i
 
 const segmenter = typeof Intl.Segmenter === 'function'
   ? new Intl.Segmenter('en', { granularity: 'sentence' })
@@ -31,11 +35,13 @@ export const hasSentenceSegmentation = !!segmenter
 
 function sentenceAt(segments, text, offset) {
   const { index, segment } = segments?.containing(offset) ?? { index: 0, segment: text }
+  const protectedDetails = segment.includes(linkMarker) ||
+    calendarDate.test(segment) || timing.test(segment) || address.test(segment)
   return {
     start: index,
     end: index + segment.length,
-    protected: segment.includes(linkMarker) || practical.test(segment) ||
-      calendarDate.test(segment) || timing.test(segment) || address.test(segment),
+    protected: protectedDetails || practical.test(segment),
+    surveyAllowed: !!segments && !protectedDetails && !surveyConditions.test(segment.replace(/’/g, "'")),
   }
 }
 
@@ -47,7 +53,10 @@ export function contextualCandidates(text, candidates) {
   for (const candidate of candidates.sort((a, b) => a.start - b.start)) {
     if (!sentence || sentence.end <= candidate.start)
       sentence = sentenceAt(segments, text, candidate.start)
-    if (sentence.protected) continue
+    if (candidate.id === surveyRuleId) {
+      if (!sentence.surveyAllowed || candidate.end > sentence.end ||
+        !surveyInvitation.test(text.slice(sentence.start, candidate.start))) continue
+    } else if (sentence.protected) continue
     if (candidate.end > sentence.end) {
       if (typeof candidate.id === 'number') continue
       let last = sentence

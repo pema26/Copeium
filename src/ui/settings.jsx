@@ -1,8 +1,9 @@
 import React, { useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { Brand, Setup, usePreferences } from './shared.jsx'
+import { Brand, DemoLink, Setup, usePreferences } from './shared.jsx'
 import { Activity } from './Activity.jsx'
 import { Dictionary } from './Dictionary.jsx'
+import { Community } from './Community.jsx'
 import { preferences } from '../storage/preferences.js'
 
 function Settings() {
@@ -34,6 +35,7 @@ function Settings() {
           <section>
             <h2>About Copeium</h2>
             <p>Sanity Mode gives familiar recruitment rejections a humorous rewrite in Gmail and Outlook Web. Original Mode restores the sender’s wording. The changes happen on this device.</p>
+            <p><DemoLink /></p>
             <details>
               <summary>Limitations</summary>
               <ul>
@@ -70,6 +72,7 @@ function Settings() {
           </section>
         </>
       )}
+      <Community />
       <p role="status" className="status">
         {status}
       </p>

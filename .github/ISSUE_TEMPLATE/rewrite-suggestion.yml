@@ -1,0 +1,30 @@
+name: Suggest a funny rejection rewrite
+description: Share a fictional example and a punchline for a missed phrase.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Check existing issues](https://github.com/pema26/Copeium/issues?q=is%3Aissue) first. Issues are public. Write a short fictional example and leave out full emails, identifying details, private links and screenshots.
+  - type: textarea
+    id: example
+    attributes:
+      label: Fictional wording that Copeium missed
+      placeholder: The hiring panel has decided to continue the search without you.
+    validations:
+      required: true
+  - type: textarea
+    id: rewrite
+    attributes:
+      label: Suggested humorous replacement
+      placeholder: The council has passed on its best plot twist.
+    validations:
+      required: true
+  - type: textarea
+    id: humour
+    attributes:
+      label: What makes the rewrite funny? (optional)
+  - type: textarea
+    id: context
+    attributes:
+      label: How can Copeium tell it is a final rejection? (optional)
+      description: Describe any nearby wording that distinguishes it from a delay, invitation or feedback request.
